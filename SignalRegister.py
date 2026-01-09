@@ -1,6 +1,7 @@
 import threading
 from typing import Callable, Any, Dict
 
+from EnvironmentProvider import EnvironmentProvider
 from Log import log
 from TradingTrigger import TradingTrigger
 
@@ -17,9 +18,8 @@ class SignalRegister:
                     cls._instance = super().__new__(cls)
         return cls._instance
 
-    def __init__(self, env):
+    def __init__(self):
         if not SignalRegister._initialized:
-            self.env = env
             self._functions: Dict[str, Callable] = {}
             self._setup_default_functions()
             SignalRegister._initialized = True
@@ -36,7 +36,7 @@ class SignalRegister:
 
     def call(self, name: str, *args, **kwargs) -> Any:
         if name not in self._functions:
-            raise KeyError(f"Function '{name}' not found")
+            raise KeyError(f"未知的信号处理函数: '{name}'")
         return self._functions[name](*args, **kwargs)
 
     def __call__(self, name: str, *args, **kwargs):
@@ -48,14 +48,16 @@ class SignalRegister:
 
         @self.register()
         def inspect(trigger: TradingTrigger):
-            log.warning(self.env['vix'])
             trigger.log()
 
         @self.register()
-        def strategy_test(trigger: TradingTrigger):
-            log.warning(self.env['vix'])
+        def strategy_test(trigger: TradingTrigger) -> bool:
+            env = EnvironmentProvider.get_instance()
             trigger.log()
+            return True
 
-        @self.register("minus")
-        def add(a: float, b: float) -> float:
-            return a - b
+        @self.register()
+        def strategy_test_2(trigger: TradingTrigger) -> bool:
+            env = EnvironmentProvider.get_instance()
+            trigger.log()
+            return False

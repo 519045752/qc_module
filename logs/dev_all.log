@@ -4952,3 +4952,1232 @@
     "daily_limit_used": 0
 } | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:39:57.379153'}
 2026-01-09 22:41:00.229 | INFO     | Log | dev | 25904 | 22716 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:41:00.229733'}
+2026-01-09 22:56:14.610 | INFO     | Log | dev | 45444 | 47120 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:56:14.610613'}
+2026-01-09 22:56:23.511 | INFO     | Log | dev | 45180 | 29432 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:56:23.511374'}
+2026-01-09 22:56:23.546 | DEBUG    | Log | dev | 45180 | 29432 | Log._log_with_context:356 | {
+    "cash": "10_000_000",
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:56:23.511374'}
+2026-01-09 22:56:43.976 | INFO     | Log | dev | 41856 | 44580 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:56:43.976931'}
+2026-01-09 22:56:44.013 | DEBUG    | Log | dev | 41856 | 44580 | Log._log_with_context:356 | 10_000_000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:56:43.976931'}
+2026-01-09 22:56:44.013 | DEBUG    | Log | dev | 41856 | 44580 | Log._log_with_context:356 | {
+    "cash": "10_000_000",
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:56:43.976931'}
+2026-01-09 22:59:07.722 | INFO     | Log | dev | 45144 | 29652 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:59:07.722608'}
+2026-01-09 22:59:07.757 | DEBUG    | Log | dev | 45144 | 29652 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:59:07.722608'}
+2026-01-09 22:59:07.757 | DEBUG    | Log | dev | 45144 | 29652 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T22:59:07.722608'}
+2026-01-09 23:13:21.306 | INFO     | Log | dev | 29960 | 40164 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T23:13:21.306750'}
+2026-01-09 23:13:21.341 | DEBUG    | Log | dev | 29960 | 40164 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T23:13:21.306750'}
+2026-01-09 23:13:21.342 | DEBUG    | Log | dev | 29960 | 40164 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-09T23:13:21.306750'}
+2026-01-10 01:56:23.833 | INFO     | Log | dev | 6748 | 49928 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:23.833502'}
+2026-01-10 01:56:23.872 | DEBUG    | Log | dev | 6748 | 49928 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:23.833502'}
+2026-01-10 01:56:47.466 | INFO     | Log | dev | 29884 | 33060 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:47.466586'}
+2026-01-10 01:56:47.502 | DEBUG    | Log | dev | 29884 | 33060 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:47.466586'}
+2026-01-10 01:56:47.502 | DEBUG    | Log | dev | 29884 | 33060 | Log._log_with_context:356 | {
+    "name": "SQQQ",
+    "holding_weight": 60,
+    "strategies": [
+        {
+            "name": "strategy_test_2",
+            "priority": 2,
+            "params": {
+                "sigma_level": [
+                    1.83,
+                    3.72,
+                    7.5
+                ],
+                "volume": 0.1,
+                "max_short_ratio": 0.3
+            }
+        },
+        {
+            "name": "strategy_test",
+            "priority": 1,
+            "params": {
+                "sigma_level": [
+                    1.83,
+                    3.72,
+                    7.5
+                ],
+                "volume": 0.1,
+                "max_short_ratio": 0.3
+            }
+        }
+    ]
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:47.466586'}
+2026-01-10 01:56:47.503 | DEBUG    | Log | dev | 29884 | 33060 | Log._log_with_context:356 | {
+    "name": "SOXS",
+    "holding_weight": 40,
+    "strategies": [
+        {
+            "name": "strategy_test",
+            "priority": 1,
+            "params": {
+                "sigma_level": [
+                    3.18,
+                    6.51,
+                    13.2
+                ],
+                "volume": 0.1,
+                "max_short_ratio": 0.3
+            }
+        }
+    ]
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:47.466586'}
+2026-01-10 01:56:47.503 | DEBUG    | Log | dev | 29884 | 33060 | Log._log_with_context:356 | {
+    "name": "SPXU",
+    "holding_weight": 100,
+    "strategies": [
+        {
+            "name": "strategy_test",
+            "priority": 1,
+            "params": {
+                "sigma_level": [
+                    3.18,
+                    6.51,
+                    13.2
+                ],
+                "volume": 0.1,
+                "max_short_ratio": 0.3
+            }
+        }
+    ]
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:47.466586'}
+2026-01-10 01:56:47.503 | DEBUG    | Log | dev | 29884 | 33060 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:47.466586'}
+2026-01-10 01:56:57.566 | INFO     | Log | dev | 42320 | 48288 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:57.566605'}
+2026-01-10 01:56:57.600 | DEBUG    | Log | dev | 42320 | 48288 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:57.566605'}
+2026-01-10 01:56:57.600 | DEBUG    | Log | dev | 42320 | 48288 | Log._log_with_context:356 | SQQQ | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:57.566605'}
+2026-01-10 01:56:57.600 | DEBUG    | Log | dev | 42320 | 48288 | Log._log_with_context:356 | SOXS | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:57.566605'}
+2026-01-10 01:56:57.600 | DEBUG    | Log | dev | 42320 | 48288 | Log._log_with_context:356 | SPXU | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:57.566605'}
+2026-01-10 01:56:57.601 | DEBUG    | Log | dev | 42320 | 48288 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T01:56:57.566605'}
+2026-01-10 02:19:27.685 | INFO     | Log | dev | 41080 | 18592 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:19:27.685155'}
+2026-01-10 02:20:17.670 | INFO     | Log | dev | 46580 | 26832 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:20:17.670672'}
+2026-01-10 02:20:17.704 | DEBUG    | Log | dev | 46580 | 26832 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:20:17.670672'}
+2026-01-10 02:20:17.704 | ERROR    | Log | dev | 46580 | 26832 | Log._log_with_context:356 | SQQQ | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:20:17.670672'}
+2026-01-10 02:20:17.705 | DEBUG    | Log | dev | 46580 | 26832 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:20:17.670672'}
+2026-01-10 02:20:17.705 | DEBUG    | Log | dev | 46580 | 26832 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:20:17.670672'}
+2026-01-10 02:20:17.705 | ERROR    | Log | dev | 46580 | 26832 | Log._log_with_context:356 | SOXS | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:20:17.670672'}
+2026-01-10 02:20:17.705 | DEBUG    | Log | dev | 46580 | 26832 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:20:17.670672'}
+2026-01-10 02:20:17.705 | ERROR    | Log | dev | 46580 | 26832 | Log._log_with_context:356 | SPXU | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:20:17.670672'}
+2026-01-10 02:20:17.706 | DEBUG    | Log | dev | 46580 | 26832 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:20:17.670672'}
+2026-01-10 02:31:06.454 | INFO     | Log | dev | 48676 | 27624 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:31:06.454013'}
+2026-01-10 02:31:06.487 | DEBUG    | Log | dev | 48676 | 27624 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:31:06.454013'}
+2026-01-10 02:31:06.488 | DEBUG    | Log | dev | 48676 | 27624 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:31:06.454013'}
+2026-01-10 02:31:25.873 | INFO     | Log | dev | 5768 | 40292 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:31:25.873026'}
+2026-01-10 02:31:25.906 | DEBUG    | Log | dev | 5768 | 40292 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:31:25.873026'}
+2026-01-10 02:31:25.907 | DEBUG    | Log | dev | 5768 | 40292 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:31:25.873026'}
+2026-01-10 02:31:25.907 | DEBUG    | Log | dev | 5768 | 40292 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:31:25.873026'}
+2026-01-10 02:31:25.908 | DEBUG    | Log | dev | 5768 | 40292 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:31:25.873026'}
+2026-01-10 02:31:25.908 | DEBUG    | Log | dev | 5768 | 40292 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:31:25.873026'}
+2026-01-10 02:31:25.908 | DEBUG    | Log | dev | 5768 | 40292 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:31:25.873026'}
+2026-01-10 02:33:12.886 | INFO     | Log | dev | 34384 | 49344 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:33:12.886186'}
+2026-01-10 02:33:12.921 | DEBUG    | Log | dev | 34384 | 49344 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:33:12.886186'}
+2026-01-10 02:33:12.921 | DEBUG    | Log | dev | 34384 | 49344 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:33:12.886186'}
+2026-01-10 02:34:28.933 | INFO     | Log | dev | 42164 | 38544 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:34:28.933933'}
+2026-01-10 02:34:28.968 | DEBUG    | Log | dev | 42164 | 38544 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:34:28.933933'}
+2026-01-10 02:34:28.969 | DEBUG    | Log | dev | 42164 | 38544 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:34:28.933933'}
+2026-01-10 02:41:04.311 | INFO     | Log | dev | 41940 | 13244 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:41:04.311457'}
+2026-01-10 02:41:04.343 | DEBUG    | Log | dev | 41940 | 13244 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:41:04.311457'}
+2026-01-10 02:41:04.343 | DEBUG    | Log | dev | 41940 | 13244 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:41:04.311457'}
+2026-01-10 02:41:04.343 | DEBUG    | Log | dev | 41940 | 13244 | Log._log_with_context:356 | <EnvironmentProvider.EnvironmentProvider object at 0x000001DB2BBCE3C0> | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:41:04.311457'}
+2026-01-10 02:41:04.343 | DEBUG    | Log | dev | 41940 | 13244 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:41:04.311457'}
+2026-01-10 02:41:47.880 | INFO     | Log | dev | 49212 | 40884 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:41:47.880950'}
+2026-01-10 02:41:47.916 | DEBUG    | Log | dev | 49212 | 40884 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:41:47.880950'}
+2026-01-10 02:41:47.916 | DEBUG    | Log | dev | 49212 | 40884 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:41:47.880950'}
+2026-01-10 02:41:47.916 | DEBUG    | Log | dev | 49212 | 40884 | Log._log_with_context:356 | <EnvironmentProvider.EnvironmentProvider object at 0x000001DFA761E3C0> | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:41:47.880950'}
+2026-01-10 02:41:47.917 | DEBUG    | Log | dev | 49212 | 40884 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:41:47.880950'}
+2026-01-10 02:42:07.657 | INFO     | Log | dev | 44000 | 6012 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:07.657176'}
+2026-01-10 02:42:07.690 | DEBUG    | Log | dev | 44000 | 6012 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:07.657176'}
+2026-01-10 02:42:07.691 | DEBUG    | Log | dev | 44000 | 6012 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:07.657176'}
+2026-01-10 02:42:07.691 | DEBUG    | Log | dev | 44000 | 6012 | Log._log_with_context:356 | <EnvironmentProvider.EnvironmentProvider object at 0x0000017075F8A510> | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:07.657176'}
+2026-01-10 02:42:07.691 | DEBUG    | Log | dev | 44000 | 6012 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:07.657176'}
+2026-01-10 02:42:14.122 | INFO     | Log | dev | 24464 | 27136 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:42:14.155 | DEBUG    | Log | dev | 24464 | 27136 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:42:14.155 | DEBUG    | Log | dev | 24464 | 27136 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:42:14.155 | DEBUG    | Log | dev | 24464 | 27136 | Log._log_with_context:356 | <EnvironmentProvider.EnvironmentProvider object at 0x000001BFE610E510> | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:42:14.156 | DEBUG    | Log | dev | 24464 | 27136 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:42:14.156 | DEBUG    | Log | dev | 24464 | 27136 | Log._log_with_context:356 | <EnvironmentProvider.EnvironmentProvider object at 0x000001BFE610E510> | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:42:14.156 | DEBUG    | Log | dev | 24464 | 27136 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:42:14.156 | DEBUG    | Log | dev | 24464 | 27136 | Log._log_with_context:356 | <EnvironmentProvider.EnvironmentProvider object at 0x000001BFE610E510> | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:42:14.156 | DEBUG    | Log | dev | 24464 | 27136 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:42:14.157 | DEBUG    | Log | dev | 24464 | 27136 | Log._log_with_context:356 | <EnvironmentProvider.EnvironmentProvider object at 0x000001BFE610E510> | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:42:14.157 | DEBUG    | Log | dev | 24464 | 27136 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:42:14.122647'}
+2026-01-10 02:47:30.840 | INFO     | Log | dev | 41036 | 12012 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:47:30.840199'}
+2026-01-10 02:47:30.872 | DEBUG    | Log | dev | 41036 | 12012 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:47:30.840199'}
+2026-01-10 02:47:30.873 | DEBUG    | Log | dev | 41036 | 12012 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:47:30.840199'}
+2026-01-10 02:47:30.873 | DEBUG    | Log | dev | 41036 | 12012 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:47:30.840199'}
+2026-01-10 02:47:30.873 | DEBUG    | Log | dev | 41036 | 12012 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:47:30.840199'}
+2026-01-10 02:47:30.873 | DEBUG    | Log | dev | 41036 | 12012 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:47:30.840199'}
+2026-01-10 02:47:30.874 | DEBUG    | Log | dev | 41036 | 12012 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:47:30.840199'}
+2026-01-10 02:48:03.195 | INFO     | Log | dev | 49736 | 46836 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:48:03.195771'}
+2026-01-10 02:48:03.230 | DEBUG    | Log | dev | 49736 | 46836 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:48:03.195771'}
+2026-01-10 02:48:03.230 | DEBUG    | Log | dev | 49736 | 46836 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:48:03.195771'}
+2026-01-10 02:48:03.231 | DEBUG    | Log | dev | 49736 | 46836 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:48:03.195771'}
+2026-01-10 02:48:03.231 | ERROR    | Log | dev | 49736 | 46836 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:48:03.195771'}
+2026-01-10 02:48:03.231 | DEBUG    | Log | dev | 49736 | 46836 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:48:03.195771'}
+2026-01-10 02:48:03.231 | DEBUG    | Log | dev | 49736 | 46836 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:48:03.195771'}
+2026-01-10 02:48:03.231 | ERROR    | Log | dev | 49736 | 46836 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:48:03.195771'}
+2026-01-10 02:48:03.232 | DEBUG    | Log | dev | 49736 | 46836 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:48:03.195771'}
+2026-01-10 02:48:03.232 | ERROR    | Log | dev | 49736 | 46836 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T02:48:03.195771'}
+2026-01-10 03:02:32.072 | INFO     | Log | dev | 27624 | 28892 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:32.072162'}
+2026-01-10 03:02:40.621 | INFO     | Log | dev | 49792 | 48892 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:40.621359'}
+2026-01-10 03:02:40.655 | DEBUG    | Log | dev | 49792 | 48892 | Log._log_with_context:356 | 10000000 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:40.621359'}
+2026-01-10 03:02:40.655 | DEBUG    | Log | dev | 49792 | 48892 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:40.621359'}
+2026-01-10 03:02:40.655 | DEBUG    | Log | dev | 49792 | 48892 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:40.621359'}
+2026-01-10 03:02:40.656 | ERROR    | Log | dev | 49792 | 48892 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:40.621359'}
+2026-01-10 03:02:40.656 | DEBUG    | Log | dev | 49792 | 48892 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:40.621359'}
+2026-01-10 03:02:40.656 | DEBUG    | Log | dev | 49792 | 48892 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:40.621359'}
+2026-01-10 03:02:40.656 | ERROR    | Log | dev | 49792 | 48892 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:40.621359'}
+2026-01-10 03:02:40.657 | DEBUG    | Log | dev | 49792 | 48892 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:40.621359'}
+2026-01-10 03:02:40.657 | ERROR    | Log | dev | 49792 | 48892 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:02:40.621359'}
+2026-01-10 03:03:44.710 | INFO     | Log | dev | 44020 | 41244 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:03:44.710757'}
+2026-01-10 03:03:44.743 | DEBUG    | Log | dev | 44020 | 41244 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:03:44.710757'}
+2026-01-10 03:03:44.743 | DEBUG    | Log | dev | 44020 | 41244 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:03:44.710757'}
+2026-01-10 03:03:44.743 | DEBUG    | Log | dev | 44020 | 41244 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:03:44.710757'}
+2026-01-10 03:03:44.744 | ERROR    | Log | dev | 44020 | 41244 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:03:44.710757'}
+2026-01-10 03:03:44.744 | DEBUG    | Log | dev | 44020 | 41244 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:03:44.710757'}
+2026-01-10 03:03:44.744 | DEBUG    | Log | dev | 44020 | 41244 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:03:44.710757'}
+2026-01-10 03:03:44.744 | ERROR    | Log | dev | 44020 | 41244 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:03:44.710757'}
+2026-01-10 03:03:44.745 | DEBUG    | Log | dev | 44020 | 41244 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:03:44.710757'}
+2026-01-10 03:03:44.745 | ERROR    | Log | dev | 44020 | 41244 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:03:44.710757'}
+2026-01-10 03:04:11.202 | INFO     | Log | dev | 45584 | 8836 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:11.202480'}
+2026-01-10 03:04:11.234 | DEBUG    | Log | dev | 45584 | 8836 | Log._log_with_context:356 | [
+    "watchdog_test_1",
+    "watchdog_test_2"
+] | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:11.202480'}
+2026-01-10 03:04:11.234 | DEBUG    | Log | dev | 45584 | 8836 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:11.202480'}
+2026-01-10 03:04:11.234 | DEBUG    | Log | dev | 45584 | 8836 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:11.202480'}
+2026-01-10 03:04:11.235 | ERROR    | Log | dev | 45584 | 8836 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:11.202480'}
+2026-01-10 03:04:11.235 | DEBUG    | Log | dev | 45584 | 8836 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:11.202480'}
+2026-01-10 03:04:11.235 | DEBUG    | Log | dev | 45584 | 8836 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:11.202480'}
+2026-01-10 03:04:11.235 | ERROR    | Log | dev | 45584 | 8836 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:11.202480'}
+2026-01-10 03:04:11.236 | DEBUG    | Log | dev | 45584 | 8836 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:11.202480'}
+2026-01-10 03:04:11.236 | ERROR    | Log | dev | 45584 | 8836 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:11.202480'}
+2026-01-10 03:04:47.324 | INFO     | Log | dev | 43108 | 41316 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:47.323993'}
+2026-01-10 03:04:47.361 | DEBUG    | Log | dev | 43108 | 41316 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:47.323993'}
+2026-01-10 03:04:47.362 | DEBUG    | Log | dev | 43108 | 41316 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:47.323993'}
+2026-01-10 03:04:47.362 | ERROR    | Log | dev | 43108 | 41316 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:47.323993'}
+2026-01-10 03:04:47.362 | DEBUG    | Log | dev | 43108 | 41316 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:47.323993'}
+2026-01-10 03:04:47.363 | DEBUG    | Log | dev | 43108 | 41316 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:47.323993'}
+2026-01-10 03:04:47.363 | ERROR    | Log | dev | 43108 | 41316 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:47.323993'}
+2026-01-10 03:04:47.363 | DEBUG    | Log | dev | 43108 | 41316 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:47.323993'}
+2026-01-10 03:04:47.363 | ERROR    | Log | dev | 43108 | 41316 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:04:47.323993'}
+2026-01-10 03:05:50.021 | INFO     | Log | dev | 10056 | 49612 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:05:50.021085'}
+2026-01-10 03:05:50.053 | DEBUG    | Log | dev | 10056 | 49612 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:05:50.021085'}
+2026-01-10 03:05:50.054 | DEBUG    | Log | dev | 10056 | 49612 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:05:50.021085'}
+2026-01-10 03:05:50.054 | ERROR    | Log | dev | 10056 | 49612 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:05:50.021085'}
+2026-01-10 03:05:50.054 | DEBUG    | Log | dev | 10056 | 49612 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:05:50.021085'}
+2026-01-10 03:05:50.054 | DEBUG    | Log | dev | 10056 | 49612 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:05:50.021085'}
+2026-01-10 03:05:50.054 | ERROR    | Log | dev | 10056 | 49612 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:05:50.021085'}
+2026-01-10 03:05:50.054 | DEBUG    | Log | dev | 10056 | 49612 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:05:50.021085'}
+2026-01-10 03:05:50.055 | ERROR    | Log | dev | 10056 | 49612 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:05:50.021085'}
+2026-01-10 03:06:07.647 | INFO     | Log | dev | 40204 | 10528 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:06:07.647061'}
+2026-01-10 03:06:07.679 | DEBUG    | Log | dev | 40204 | 10528 | Log._log_with_context:356 | [
+    "watchdog_test_1",
+    "watchdog_test_2"
+] | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:06:07.647061'}
+2026-01-10 03:06:07.680 | DEBUG    | Log | dev | 40204 | 10528 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:06:07.647061'}
+2026-01-10 03:06:07.680 | DEBUG    | Log | dev | 40204 | 10528 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:06:07.647061'}
+2026-01-10 03:06:07.680 | ERROR    | Log | dev | 40204 | 10528 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:06:07.647061'}
+2026-01-10 03:06:07.681 | DEBUG    | Log | dev | 40204 | 10528 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:06:07.647061'}
+2026-01-10 03:06:07.681 | DEBUG    | Log | dev | 40204 | 10528 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:06:07.647061'}
+2026-01-10 03:06:07.681 | ERROR    | Log | dev | 40204 | 10528 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:06:07.647061'}
+2026-01-10 03:06:07.682 | DEBUG    | Log | dev | 40204 | 10528 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:06:07.647061'}
+2026-01-10 03:06:07.682 | ERROR    | Log | dev | 40204 | 10528 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:06:07.647061'}
+2026-01-10 03:10:55.526 | INFO     | Log | dev | 49680 | 49860 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:10:55.526741'}
+2026-01-10 03:10:55.563 | DEBUG    | Log | dev | 49680 | 49860 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:10:55.526741'}
+2026-01-10 03:12:55.710 | INFO     | Log | dev | 49792 | 28328 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:12:55.710081'}
+2026-01-10 03:12:55.740 | DEBUG    | Log | dev | 49792 | 28328 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:12:55.710081'}
+2026-01-10 03:14:18.502 | INFO     | Log | dev | 4632 | 36880 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:14:18.501993'}
+2026-01-10 03:14:18.535 | DEBUG    | Log | dev | 4632 | 36880 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:14:18.501993'}
+2026-01-10 03:14:38.186 | INFO     | Log | dev | 43572 | 11896 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:14:38.186367'}
+2026-01-10 03:14:38.222 | DEBUG    | Log | dev | 43572 | 11896 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:14:38.186367'}
+2026-01-10 03:14:47.129 | INFO     | Log | dev | 18456 | 38336 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:14:47.129088'}
+2026-01-10 03:14:47.167 | DEBUG    | Log | dev | 18456 | 38336 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:14:47.129088'}
+2026-01-10 03:14:47.168 | DEBUG    | Log | dev | 18456 | 38336 | Log._log_with_context:356 | 2024-01-01 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:14:47.129088'}
+2026-01-10 03:15:13.598 | INFO     | Log | dev | 50156 | 42048 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:13.598359'}
+2026-01-10 03:15:13.632 | DEBUG    | Log | dev | 50156 | 42048 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:13.598359'}
+2026-01-10 03:15:13.632 | ERROR    | Log | dev | 50156 | 42048 | Log._log_with_context:356 | 触发看门狗watchdog_test_1 | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:13.598359'}
+2026-01-10 03:15:13.632 | DEBUG    | Log | dev | 50156 | 42048 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:13.598359'}
+2026-01-10 03:15:13.632 | ERROR    | Log | dev | 50156 | 42048 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:13.598359'}
+2026-01-10 03:15:13.633 | DEBUG    | Log | dev | 50156 | 42048 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:13.598359'}
+2026-01-10 03:15:13.633 | DEBUG    | Log | dev | 50156 | 42048 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:13.598359'}
+2026-01-10 03:15:13.633 | ERROR    | Log | dev | 50156 | 42048 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:13.598359'}
+2026-01-10 03:15:13.633 | DEBUG    | Log | dev | 50156 | 42048 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:13.598359'}
+2026-01-10 03:15:13.634 | ERROR    | Log | dev | 50156 | 42048 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:13.598359'}
+2026-01-10 03:15:27.914 | INFO     | Log | dev | 6152 | 31016 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:27.914043'}
+2026-01-10 03:15:27.954 | DEBUG    | Log | dev | 6152 | 31016 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:27.914043'}
+2026-01-10 03:15:27.954 | ERROR    | Log | dev | 6152 | 31016 | Log._log_with_context:356 | 触发看门狗watchdog_test_1! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:27.914043'}
+2026-01-10 03:15:55.744 | INFO     | Log | dev | 27420 | 31312 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:55.744088'}
+2026-01-10 03:15:55.783 | DEBUG    | Log | dev | 27420 | 31312 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:55.744088'}
+2026-01-10 03:15:55.783 | DEBUG    | Log | dev | 27420 | 31312 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:55.744088'}
+2026-01-10 03:15:55.783 | ERROR    | Log | dev | 27420 | 31312 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:55.744088'}
+2026-01-10 03:15:55.784 | DEBUG    | Log | dev | 27420 | 31312 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:55.744088'}
+2026-01-10 03:15:55.784 | DEBUG    | Log | dev | 27420 | 31312 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:55.744088'}
+2026-01-10 03:15:55.784 | ERROR    | Log | dev | 27420 | 31312 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:55.744088'}
+2026-01-10 03:15:55.784 | DEBUG    | Log | dev | 27420 | 31312 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:55.744088'}
+2026-01-10 03:15:55.785 | ERROR    | Log | dev | 27420 | 31312 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:15:55.744088'}
+2026-01-10 03:24:06.384 | INFO     | Log | dev | 46188 | 25904 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:24:06.384063'}
+2026-01-10 03:24:06.418 | DEBUG    | Log | dev | 46188 | 25904 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:24:06.384063'}
+2026-01-10 03:25:11.171 | INFO     | Log | dev | 43152 | 49144 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:25:11.171645'}
+2026-01-10 03:25:11.207 | DEBUG    | Log | dev | 43152 | 49144 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:25:11.171645'}
+2026-01-10 03:25:11.207 | DEBUG    | Log | dev | 43152 | 49144 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:25:11.171645'}
+2026-01-10 03:25:11.207 | ERROR    | Log | dev | 43152 | 49144 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:25:11.171645'}
+2026-01-10 03:25:11.208 | DEBUG    | Log | dev | 43152 | 49144 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:25:11.171645'}
+2026-01-10 03:25:11.208 | DEBUG    | Log | dev | 43152 | 49144 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:25:11.171645'}
+2026-01-10 03:25:11.208 | ERROR    | Log | dev | 43152 | 49144 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:25:11.171645'}
+2026-01-10 03:25:11.209 | DEBUG    | Log | dev | 43152 | 49144 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:25:11.171645'}
+2026-01-10 03:25:11.209 | ERROR    | Log | dev | 43152 | 49144 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:25:11.171645'}
+2026-01-10 03:54:42.290 | INFO     | Log | dev | 50052 | 36332 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:42.290702'}
+2026-01-10 03:54:42.304 | DEBUG    | Log | dev | 50052 | 36332 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:42.290702'}
+2026-01-10 03:54:54.804 | INFO     | Log | dev | 37048 | 45420 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:54.804624'}
+2026-01-10 03:54:54.816 | DEBUG    | Log | dev | 37048 | 45420 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:54.804624'}
+2026-01-10 03:54:54.817 | DEBUG    | Log | dev | 37048 | 45420 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:54.804624'}
+2026-01-10 03:54:54.817 | ERROR    | Log | dev | 37048 | 45420 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:54.804624'}
+2026-01-10 03:54:54.817 | DEBUG    | Log | dev | 37048 | 45420 | Log._log_with_context:356 | 
+对于标的: SQQQ (持仓上限: 30.0%) 执行 strategy_test_2 策略#2
+策略参数:
+{
+    "sigma_level": [
+        1.83,
+        3.72,
+        7.5
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:54.804624'}
+2026-01-10 03:54:54.818 | DEBUG    | Log | dev | 37048 | 45420 | Log._log_with_context:356 | 
+对于标的: SOXS (持仓上限: 20.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:54.804624'}
+2026-01-10 03:54:54.818 | ERROR    | Log | dev | 37048 | 45420 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:54.804624'}
+2026-01-10 03:54:54.818 | DEBUG    | Log | dev | 37048 | 45420 | Log._log_with_context:356 | 
+对于标的: SPXU (持仓上限: 50.0%) 执行 strategy_test 策略#1
+策略参数:
+{
+    "sigma_level": [
+        3.18,
+        6.51,
+        13.2
+    ],
+    "volume": 0.1,
+    "max_short_ratio": 0.3
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:54.804624'}
+2026-01-10 03:54:54.818 | ERROR    | Log | dev | 37048 | 45420 | Log._log_with_context:356 | 执行交易! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:54:54.804624'}
+2026-01-10 03:56:56.288 | INFO     | Log | dev | 30508 | 49944 | Log.__init__:82 | 日志系统初始化完成 - 环境: dev, 级别: DEBUG | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:56:56.288548'}
+2026-01-10 03:56:56.301 | DEBUG    | Log | dev | 30508 | 49944 | Log._log_with_context:356 | {
+    "cash": 10000000,
+    "start_date": "2024-01-01",
+    "order_fee": 0,
+    "currency": "USD",
+    "daily_limit_ratio": 0.4,
+    "daily_limit_used": 0
+} | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:56:56.288548'}
+2026-01-10 03:56:56.301 | ERROR    | Log | dev | 30508 | 49944 | Log._log_with_context:356 | 触发看门狗watchdog_test_2! | {'name': 'Log', 'env': 'dev', 'timestamp': '2026-01-10T03:56:56.288548'}

@@ -2,9 +2,11 @@ import json
 import threading
 from typing import Generator, Any, Callable, Dict, Optional, List
 
+from EnvironmentProvider import EnvironmentProvider
 from Log import log, Log
 from SignalRegister import SignalRegister
 from TradingTrigger import TradingTrigger
+from WatchdogRegister import WatchdogRegister
 
 
 class TradingPipeline:
@@ -19,10 +21,20 @@ class TradingPipeline:
                     cls._instance = super().__new__(cls)
         return cls._instance
 
-    def __init__(self):
+    def __init__(self, config):
         if not TradingPipeline._initialized:
             self.pipeline: Dict[str, List[TradingTrigger]] = {}
             self._total_holding_weight: float = 0
+
+            for target in config['targets']:
+                for strategy in target['strategies']:
+                    trigger = (TradingTrigger.create()
+                               .on(target)
+                               .when(strategy)
+                               # .log()
+                               )
+                    self.add(trigger)
+
             TradingPipeline._initialized = True
 
     def add(self, trigger: TradingTrigger):
@@ -63,12 +75,24 @@ class TradingPipeline:
             self.pipeline[target_name] = sorted(self.pipeline[target_name], key=lambda x: x.strategy.priority)
         return self
 
-    def execute(self, env: Dict):
-        # FIXME 线程堵塞情况下, 单例导致env相互覆盖
-        register = SignalRegister(env)
+    def execute(self):
+        # FIXME 线程堵塞情况下, 单例导致env相互覆盖, 考虑加锁
+        envProvider = EnvironmentProvider.get_instance()
+        watchdog_func = WatchdogRegister()
+        for watchdog in envProvider.env.watchdog_list:
+            if watchdog_func(watchdog):
+                log.error(f"触发看门狗{watchdog}!")
+                return
+
+        signal_func = SignalRegister()
+
         for target_name in self.pipeline:
             for trigger in self.pipeline[target_name]:
                 # pass
-                register("inspect", trigger)
+                if signal_func(trigger.strategy.name, trigger):
+                    # TODO 风控, 但是针对的是标的 还是 标的的策略?
+                    # TODO 交易语句
+                    log.error("执行交易!")
+
 
         return self

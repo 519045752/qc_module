@@ -13,6 +13,8 @@ class Env:
     daily_limit_ratio: float = 1
     daily_limit_used: float = 0
 
+    watchdog_list = []
+
     @classmethod
     def from_dict(cls, data: dict) -> 'Env':
         valid_fields = {f.name for f in fields(cls)}
